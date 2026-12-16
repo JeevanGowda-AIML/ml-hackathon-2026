@@ -1,0 +1,14 @@
+# Exclude hackathon prompt PDF, PPTX template, and internal planning/description notes
+*.pdf
+*.pptx
+HACKATHON_STEP_BY_STEP_GUIDE.md
+ROUND_1_SLIDES_4_TO_6_PLAN.md
+ROUND_2_SLIDES_7_TO_9_PLAN.md
+ROUND_3_SLIDES_10_TO_12_PLAN_AND_REPORT.md
+brief_description.md
+STITCH_DASHBOARD_PROMPT.md
+
+# Python / Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
